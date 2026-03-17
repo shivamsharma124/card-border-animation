@@ -1,0 +1,20 @@
+@keyframes changebg {
+    from{ 
+        background-color: red;
+        border-radius: 0px;
+        transform: translateZ(0px) scale(0.8);
+    }
+    to{
+        background-color: var(--bgc);
+        border-radius: 50px;
+         transform: translateZ(100px) scale(1) ;
+    }
+    
+}
+@property --bgc{
+    syntax:"<color>" ;
+    initial-value: rgb(31, 114, 215);
+    inherits: false;
+}
+   box-shadow: 10px 10px;
+    animation: changebg 10s forwards;
